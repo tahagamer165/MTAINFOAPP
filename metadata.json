@@ -1,0 +1,8 @@
+{
+  "name": "Remix MTA Radar",
+  "description": "Live MTA:SA server browser, UDP player inspector, ping tester, and network analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
